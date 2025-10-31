@@ -1,0 +1,14 @@
+DETECTIFY COMMAND MODE - FINAL FULL FIX
+
+Run normally:
+    python main_detectify_console.py
+
+or double-click run_app.bat
+
+To build EXE:
+    double-click build_exe.bat
+
+Dependencies:
+    pip install opencv-python mediapipe numpy pillow librosa soundfile scikit-image
+
+✅ This version ensures all results print and save correctly.
